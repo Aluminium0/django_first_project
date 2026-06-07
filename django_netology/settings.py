@@ -32,6 +32,7 @@ ALLOWED_HOSTS = []
 
 INSTALLED_APPS = [
     'app',
+    'calculator',
     'demo',
     'django.contrib.admin',
     'django.contrib.auth',
